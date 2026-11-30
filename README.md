@@ -36,7 +36,7 @@ A Contact Manager application developed in C++ using a hybrid data structure des
 - Trie (Bonus)
 
 ## Development Workflow
-Sequential Development: Person 1 → Person 2 → Person 3.
+Sequential Development: Dev 1 → Dev 2 → Dev 3.
 
 ## Requirements
 - C++ only.
