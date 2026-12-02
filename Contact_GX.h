@@ -11,15 +11,15 @@ private:
 public:
 
     Contact_GX(string n, string p, string e);
-     
+
     string getName() const;
     string getPhone() const;
     string getEmail() const;
 
     void setName(string n);
-    void setPhone(string p);    
+    void setPhone(string p);
     void setEmail(string e);
 
     void display() const;
 };
-#endif 
+#endif
